@@ -1,12 +1,6 @@
 import type { Metadata } from "next";
-import { Inter, Roboto_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
-
-const inter = Inter({ 
-  subsets: ["latin"],
-  variable: "--font-inter"
-});
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -20,10 +14,8 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
-const robotoMono = Roboto_Mono({
-  subsets: ["latin"],
-  variable: "--font-roboto-mono",
-});
+const inter = { variable: "--font-inter" };
+const robotoMono = { variable: "--font-roboto-mono" };
 
 export const metadata: Metadata = {
   title: "Open Lovable v3",
