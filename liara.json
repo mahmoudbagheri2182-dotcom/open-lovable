@@ -1,0 +1,9 @@
+{
+  "platform": "next",
+  "build": {
+    "location": "germany"
+  },
+  "next": {
+    "npmCiFallback": true
+  }
+}
