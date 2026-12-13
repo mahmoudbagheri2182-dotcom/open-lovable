@@ -2,7 +2,8 @@
   "app": "dokanyar-ai",
   "platform": "next",
   "build": {
-    "location": "germany"
+    "location": "germany",
+    "buildTimeout": 1200
   },
   "next": {
     "npmCiFallback": false
